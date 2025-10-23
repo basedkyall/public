@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethereal AI: Australia's Sovereign AI Megacluster - Investment Opportunity</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --metallic-black: #1C2526;
+            --gunmetal-grey: #2C3E40;
+            --light-grey: #F8F9FA;
+            --rose-gold: #E8B4A0;
+            --success-green: #10B981;
+            --problem-red: #EF4444;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            background: var(--light-grey);
+            color: var(--metallic-black);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--metallic-black) 0%, var(--gunmetal-grey) 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="0.5" fill="rgba(255,255,255,0.05)"/><circle cx="75" cy="75" r="0.3" fill="rgba(255,255,255,0.03)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .section-header {
+            color: var(--metallic-black);
+            border-bottom: 3px solid var(--rose-gold);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            page-break-after: avoid;
+        }
+
+        .premium-card {
+            background: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+            page-break-inside: avoid;
+            margin-bottom: 1rem;
+        }
+
+        .premium-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+            transform: translateY(-2px);
+        }
+
+        .metallic-accent {
+            background: linear-gradient(135deg, var(--metallic-black) 0%, var(--gunmetal-grey) 100%);
+            color: white;
+            page-break-inside: avoid;
+        }
+
+        .rose-gold-accent {
+            background: linear-gradient(135deg, var(--rose-gold) 0%, #F4C2A1 100%);
+            color: var(--metallic-black);
+            page-break-inside: avoid;
+        }
+
+        .icon-metallic {
+            color: var(--metallic-black);
+        }
+
+        .bg-problem {
+            background: rgba(239, 68, 68, 0.05);
+            border-left: 4px solid var(--problem-red);
+            page-break-inside: avoid;
+        }
+
+        .bg-success {
+            background: rgba(16, 185, 129, 0.05);
+            border-left: 4px solid var(--success-green);
+            page-break-inside: avoid;
+        }
+
+        .text-rose-gold {
+            color: var(--rose-gold);
+        }
+
+        .text-metallic {
+            color: var(--metallic-black);
+        }
+
+        .text-gunmetal {
+            color: var(--gunmetal-grey);
+        }
+
+        .chart-container {
+            height: 300px;
+            margin: 1rem 0;
+            page-break-inside: avoid;
+        }
+
+        section {
+            padding: 1.5rem 2rem;
+            border-b: 1px solid #E5E7EB;
+        }
+
+        section h2 {
+            page-break-after: avoid;
+        }
+
+        .grid {
+            page-break-inside: avoid;
+        }
+
+        .roadmap-phase {
+            page-break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+
+        .founder-photo-placeholder {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, var(--metallic-black) 0%, var(--gunmetal-grey) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        @media print {
+            body { 
+                print-color-adjust: exact; 
+                -webkit-print-color-adjust: exact;
+                font-size: 14px;
+            }
+
+            .container {
+                box-shadow: none;
+                max-width: none;
+                margin: 0;
+            }
+
+            .chart-container {
+                height: 250px;
+                page-break-inside: avoid;
+            }
+
+            .premium-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            .section-header {
+                page-break-after: avoid;
+            }
+
+            h2, h3, h4 {
+                page-break-after: avoid;
+            }
+
+            .grid {
+                page-break-inside: avoid;
+            }
+
+            .metallic-accent, .rose-gold-accent, .bg-problem, .bg-success {
+                page-break-inside: avoid;
+            }
+
+            section {
+                padding: 1rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="text-center relative z-10">
+                <h1 class="text-4xl font-bold mb-3 text-white">ETHEREAL AI</h1>
+                <h2 class="text-2xl font-semibold mb-2 text-white">Australia's Sovereign AI Megacluster</h2>
+                <p class="text-lg" style="color: var(--rose-gold);">Critical Infrastructure for National Security and Economic Sovereignty</p>
+                <div class="mt-4 text-sm" style="color: rgba(232, 180, 160, 0.8);">
+                    <i class="fas fa-calendar-alt mr-2"></i>October 2025 • Phase 1 Funding Round
+                </div>
+            </div>
+        </header>
+
+        <!-- Executive Summary -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-chart-line mr-3 icon-metallic"></i>Executive Summary
+            </h2>
+            <div class="premium-card p-5 mb-6">
+                <p class="text-base mb-3 text-gunmetal leading-relaxed">Australia stands at a critical inflection point in the global AI revolution. While other nations secure their AI sovereignty through strategic infrastructure investments, Australia faces the risk of permanent technological dependence. The proposed sovereign AI megacluster represents more than infrastructure—it's the foundation for Australia's participation as a leader, not a spectator, in the AI-driven economy.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold text-center">10-year Forecast</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$69m</p>
+                        <p class="text-sm text-rose-gold">Enterprise Value</p>
+                    </div>
+                    <ul class="space-y-1 mt-2 text-sm text-gray-200">
+                        <li>• Projected IRR: 30%</li>
+                        <li>• Payback Period: 12 weeks</li>
+                        <li>• Margin >60%</li>
+                    </ul>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold text-center">Government Market</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$2.8B</p>
+                        <p class="text-sm text-rose-gold">Federal IT Investment</p>
+                    </div>
+                    <ul class="space-y-1 mt-2 text-sm text-gray-200">
+                        <li>• Targeting PROTECTED & SECRET</li>
+                        <li>• Zero Australian providers</li>
+                        <li>• First-mover advantage</li>
+                    </ul>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold text-center">Fundraise Details</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$2m</p>
+                        <p class="text-sm text-rose-gold">Pre-seed funding</p>
+                    </div>
+                    <ul class="space-y-1 mt-2 text-sm text-gray-200">
+                        <li>• $2m SAFE at $10m valuation cap</li>
+                        <li>• Pilot funding to serve first agencies</li>
+                        <li>• 50% secured by GPUs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Statement -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-exclamation-triangle mr-3" style="color: var(--problem-red);"></i>The Critical Problem
+            </h2>
+
+            <!-- Strategic Quote -->
+            <div class="premium-card metallic-accent p-6 mb-5" style="border-left: 4px solid var(--rose-gold);">
+                <blockquote class="text-lg font-medium text-white italic mb-3 relative z-10">
+                    "Some problems are too important to outsource, and some capabilities are too strategic to leave to others. Starting small, starting sovereign, and starting now is the path to both impact and confidence."
+                </blockquote>
+                <cite class="text-rose-gold font-semibold text-right block">— Dave Lemphers, Maincode</cite>
+            </div>
+
+            <div class="premium-card bg-problem p-5 mb-5">
+                <h3 class="text-xl font-semibold mb-3" style="color: var(--problem-red);">Australia's AI Infrastructure Gap</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div>
+                        <h4 class="font-semibold mb-2 text-metallic">Market Void</h4>
+                        <ul class="space-y-1 text-sm text-gunmetal">
+                            <li>• No Australian sovereign AI Infrastructure providers serve the Federal Government market</li>
+                            <li>• Zero providers with PROTECTED/SECRET clearance capabilities</li>
+                            <li>• Complete dependency on foreign AI infrastructure</li>
+                            <li>• Government agencies forced to use offshore solutions</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2 text-metallic">Technical Barriers</h4>
+                        <ul class="space-y-1 text-sm text-gunmetal">
+                            <li>• Latency, bandwidth, and data sovereignty issues hinder AI adoption in Canberra</li>
+                            <li>• Sensitive data processed in foreign jurisdictions</li>
+                            <li>• No control over AI model training and bias</li>
+                            <li>• Vulnerability to supply chain disruptions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="premium-card p-5 border-l-4" style="border-left-color: var(--metallic-black);">
+                <h3 class="text-lg font-semibold mb-2 text-metallic">
+                    <i class="fas fa-globe mr-2"></i>Global Context: Supply Chain Vulnerabilities
+                </h3>
+                <p class="text-sm text-gunmetal">Recent geopolitical events demonstrate the fragility of global technology supply chains. Nvidia faces $4.5B revenue losses from U.S.-China export controls, creating unprecedented disruptions across the semiconductor industry. Australia's complete dependence on foreign AI infrastructure creates similar vulnerabilities.</p>
+            </div>
+        </section>
+
+        <!-- Ethereal AI Solution -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-server mr-3 icon-metallic"></i>Ethereal AI: Sovereign AI Mega Cluster
+            </h2>
+
+            <div class="premium-card metallic-accent p-5 mb-6" style="border-left: 4px solid var(--rose-gold);">
+                <h3 class="text-xl font-semibold mb-3 text-rose-gold">Australia's First Token-Powered AI Infrastructure</h3>
+                <p class="text-base mb-3 leading-relaxed text-white">Ethereal AI's megacluster represents a revolutionary approach to AI infrastructure, designed specifically for Australia's unique sovereignty requirements. Our large-scale data centre, built and operated with cutting-edge NVIDIA GPUs, produces the essential 'tokens' that power the AI revolution.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h3 class="text-lg font-semibold mb-3 flex items-center text-rose-gold">
+                        <i class="fas fa-microchip mr-2"></i>Architecture
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-200">
+                        <li>• <strong>Tokens:</strong> The fundamental 'unit of power' for AI model training and inference</li>
+                        <li>• <strong>High-Volume Production:</strong> Cost-effective token generation at scale</li>
+                        <li>• <strong>NVIDIA GPU Power:</strong> Latest generation processors optimised for AI workloads</li>
+                        <li>• <strong>Scalable Infrastructure:</strong> Designed to meet exponential demand growth</li>
+                    </ul>
+                </div>
+
+                <!-- Secure token pipelines -->
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h3 class="text-lg font-semibold mb-3 flex items-center text-rose-gold">
+                        <i class="fas fa-shield-alt mr-2"></i>Secure Token Pipelines
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-200">
+                        <li>• <strong>Dedicated Channels:</strong> Government-exclusive token delivery systems via private ICON network</li>
+                        <li>• <strong>Supply Guarantee:</strong> Assured capacity for critical government operations</li>
+                        <li>• <strong>Security Classifications:</strong> PROTECTED and SECRET level token processing</li>
+                        <li>• <strong>Data Sovereignty:</strong> All tokens produced and processed within Australia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Additional Quote Section -->
+            <div class="premium-card metallic-accent p-6 mb-5" style="border-left: 4px solid var(--rose-gold);">
+                <blockquote class="text-lg font-medium text-white italic mb-3 relative z-10">
+                    "It is a 'no-brainer' that a sovereign solution would be a fast route for market in the research, higher education, and government markets"
+                </blockquote>
+                <cite class="text-rose-gold font-semibold text-right block">— John Blyton, CDC Data Centres</cite>
+            </div>
+
+            <!-- Benefits for Government -->
+            <div class="premium-card p-5 mb-5">
+                <h3 class="text-lg font-semibold mb-3 text-metallic">
+                    <i class="fas fa-cogs mr-2"></i>Benefits for Government
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="premium-card metallic-accent p-4" style="border-left: 4px solid var(--rose-gold);">
+                        <ul class="space-y-2 text-sm text-gray-200">
+                            <li>• Dedicated token allocation for training and inference</li>
+                            <li>• Train large-scale models with private, sensitive data in hours</li>
+                            <li>• Run real-time inference for cyber attacks, fraud detection or autonomous systems.</li>
+                            <li>• Model climate systems, molecular dynamics, or astrophysical phenomena.</li>
+                            <li>• Perform parallel computations for genomics, fluid dynamics, or quantum mechanics.</li>
+                        </ul>
+                    </div>
+                    <div class="premium-card metallic-accent p-4" style="border-left: 4px solid var(--rose-gold);">
+                        <ul class="space-y-2 text-sm text-gray-200">
+                            <li>• Accelerate data science across massive datasets.</li>
+                            <li>• Enable predictive modelling and anomaly detection in finance, healthcare, and logistics.</li>
+                            <li>• Fine-tune models across distributed datasets with minimal latency.</li>
+                            <li>• Support secure, scalable AI deployments in defence, health, and citizen services.</li>
+                            <li>• Secure, sovereign, scalable pipelines to produce public sector ready products and services.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Megacluster Capabilities -->
+            <div class="premium-card p-5 mb-5">
+                <h3 class="text-lg font-semibold mb-3 text-metallic">
+                    <i class="fas fa-cogs mr-2"></i>Megacluster Capabilities
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                    <div class="premium-card metallic-accent p-3 text-center" style="border-left: 4px solid var(--rose-gold);">
+                        <h4 class="font-semibold text-rose-gold text-sm">Total GPUs</h4>
+                        <p class="text-xl font-bold text-white">1024</p>
+                        <p class="text-xs text-gray-200">NVIDIA RTX 6000</p>
+                    </div>
+                    <div class="premium-card metallic-accent p-3 text-center" style="border-left: 4px solid var(--rose-gold);">
+                        <h4 class="font-semibold text-rose-gold text-sm">Token Capacity</h4>
+                        <p class="text-xl font-bold text-white">400M</p>
+                        <p class="text-xs text-gray-200">Per Hour</p>
+                    </div>
+                    <div class="premium-card metallic-accent p-3 text-center" style="border-left: 4px solid var(--rose-gold);">
+                        <h4 class="font-semibold text-rose-gold text-sm">Network</h4>
+                        <p class="text-xl font-bold text-white">ICON Network</p>
+                        <p class="text-xs text-gray-200">Private Optic Fibre</p>
+                    </div>
+                    <div class="premium-card metallic-accent p-3 text-center" style="border-left: 4px solid var(--rose-gold);">
+                        <h4 class="font-semibold text-rose-gold text-sm">Security</h4>
+                        <p class="text-xl font-bold text-white">IRAP</p>
+                        <p class="text-xs text-gray-200">Certified</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Government Solutions</h4>
+                    <ul class="space-y-1 text-sm text-gray-200">
+                        <li>• Dedicated token allocation for each agency</li>
+                        <li>• Secure, isolated processing environments</li>
+                        <li>• Compliance with Australian government standards</li>
+                        <li>• 24/7 support and monitoring</li>
+                        <li>• Disaster recovery and business continuity</li>
+                    </ul>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Enterprise Benefits</h4>
+                    <ul class="space-y-1 text-sm text-gray-200">
+                        <li>• Cost-effective token pricing at scale</li>
+                        <li>• Reduced latency for Australian operations</li>
+                        <li>• Local data processing and storage</li>
+                        <li>• Flexible capacity scaling</li>
+                        <li>• Integration with existing systems</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Government Market Opportunity -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-chart-area mr-3 icon-metallic"></i>Government Market Opportunity
+            </h2>
+
+            <div class="mb-6">
+                <div class="premium-card p-5">
+                    <h3 class="text-lg font-semibold mb-3 text-metallic">Australian AI Market Growth</h3>
+                    <div class="chart-container">
+                        <canvas id="marketGrowthChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-6">
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Federal Government</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$2.8B</p>
+                        <p class="text-sm text-rose-gold">4-Year IT Investment</p>
+                    </div>
+                    <ul class="space-y-1 mt-3 text-sm text-gray-200">
+                        <li>• 18 major departments</li>
+                        <li>• 150+ agencies and entities</li>
+                        <li>• $21.6M dedicated AI integration</li>
+                        <li>• Growing digital transformation</li>
+                    </ul>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Research Sector</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$4.96B</p>
+                        <p class="text-sm text-rose-gold">R&D Investment</p>
+                    </div>
+                    <ul class="space-y-1 mt-3 text-sm text-gray-200">
+                        <li>• CSIRO and research institutes</li>
+                        <li>• University partnerships</li>
+                        <li>• Scientific computing needs</li>
+                        <li>• High-performance workloads</li>
+                    </ul>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Enterprise Market</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$43.7B</p>
+                        <p class="text-sm text-rose-gold">2034 AI Market</p>
+                    </div>
+                    <ul class="space-y-1 mt-3 text-sm text-gray-200">
+                        <li>• Financial services compliance</li>
+                        <li>• Healthcare data sovereignty</li>
+                        <li>• Critical infrastructure</li>
+                        <li>• Government contractors</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="premium-card p-5">
+                <h3 class="text-lg font-semibold mb-3 text-metallic">Security Classifications & Target Market</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                    <div class="bg-gray-100 p-3 rounded-lg text-center border border-gray-300">
+                        <h4 class="font-semibold text-gunmetal text-sm">OFFICIAL</h4>
+                        <p class="text-xs text-gunmetal">No clearance</p>
+                    </div>
+                    <div class="metallic-accent p-3 rounded-lg text-center border-2" style="border-color: var(--metallic-black);">
+                        <h4 class="font-semibold text-white text-sm">PROTECTED</h4>
+                        <p class="text-xs text-gray-200">Negative vetting 1</p>
+                    </div>
+                    <div class="metallic-accent p-3 rounded-lg text-center border-2" style="border-color: var(--metallic-black);">
+                        <h4 class="font-semibold text-white text-sm">SECRET</h4>
+                        <p class="text-xs text-gray-200">Negative vetting 2</p>
+                    </div>
+                    <div class="bg-gray-200 p-3 rounded-lg text-center border border-gray-400">
+                        <h4 class="font-semibold text-gunmetal text-sm">TOP SECRET</h4>
+                        <p class="text-xs text-gunmetal">Positive vetting</p>
+                    </div>
+                </div>
+                <p class="text-center mt-3 text-sm text-gunmetal font-semibold">PROTECTED and SECRET classifications represent 80% of the addressable market</p>
+            </div>
+        </section>
+
+        <!-- Financial Projections -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-calculator mr-3 icon-metallic"></i>Financial Projections
+            </h2>
+
+            <div class="mb-6">
+                <div class="premium-card p-5">
+                    <h3 class="text-lg font-semibold mb-3 text-metallic">Revenue Growth Projection</h3>
+                    <div class="chart-container">
+                        <canvas id="revenueProjectionChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Year 1 Financials-->
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-3 text-rose-gold">Year 1 Financials</h4>
+                    <ul class="space-y-2 text-sm text-gray-200">
+                        <li class="flex justify-between">
+                            <span>Revenue:</span>
+                            <span class="font-semibold text-white">$3.7m</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>EBITDA:</span>
+                            <span class="font-semibold text-white">$0.6m</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>GPU Collateral:</span>
+                            <span class="font-semibold text-white">$2.9m</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Agency Contracts:</span>
+                            <span class="font-semibold text-white">7</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 10year DCF-->
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-3 text-rose-gold">10-year DCF</h4>
+                    <ul class="space-y-2 text-sm text-gray-200">
+                        <li class="flex justify-between">
+                            <span>Enterprise Value:</span>
+                            <span class="font-semibold text-white">$69m</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Equity Value:</span>
+                            <span class="font-semibold text-white">$79m</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Projected IRR:</span>
+                            <span class="font-semibold text-white">30%</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Margin:</span>
+                            <span class="font-semibold text-white">67%</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Payback Period:</span>
+                            <span class="font-semibold text-white">36 months</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CoreWeave Blueprint -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-rocket mr-3 icon-metallic"></i>Proven Market Model: CoreWeave Blueprint
+            </h2>
+
+            <div class="premium-card metallic-accent p-5 mb-6" style="border-left: 4px solid var(--rose-gold);">
+                <h3 class="text-xl font-semibold mb-3 text-rose-gold">Validated Demand for Sovereign AI Infrastructure</h3>
+                <p class="mb-3 leading-relaxed text-white text-base">CoreWeave's extraordinary growth and high margin of 62% demonstrates the explosive opportunity for AI infrastructure providers. This provides the blueprint while demonstrating the model Australia must replicate to maintain technological independence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Q2 2025 Revenue</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$1.21B</p>
+                        <p class="text-sm text-gray-200">207% YoY Growth</p>
+                    </div>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Revenue Backlog</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$30.1B</p>
+                        <p class="text-sm text-gray-200">Contracted Future Revenue</p>
+                    </div>
+                </div>
+
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-2 text-rose-gold">Adjusted EBITDA</h4>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">$753M</p>
+                        <p class="text-sm text-gray-200">62% Margin</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Implementation Roadmap -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-road mr-3 icon-metallic"></i>Implementation Roadmap
+            </h2>
+
+            <div class="relative">
+                <div class="absolute left-6 top-0 bottom-0 w-1" style="background: var(--rose-gold);"></div>
+
+                <div class="space-y-6">
+                    <div class="roadmap-phase relative flex items-start">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-base metallic-accent">1</div>
+                        <div class="ml-5 premium-card p-5 flex-1">
+                            <h3 class="text-lg font-semibold mb-2 text-metallic">Phase 1: Pilot (3 months)</h3>
+                            <ul class="space-y-1 text-sm text-gunmetal">
+                                <li>• <strong>Establish first rack (4 GPU Servers)</strong> - Core infrastructure deployment</li>
+                                <li>• <strong>Commence sales pipeline</strong> - Government agency outreach and relationship building</li>
+                                <li>• <strong>Secure 4x PoCs </strong> - Proof of concepts with target agencies</li>
+                                <li>• <strong>Establish decentralised AI marketplace pipeline</strong> - Sell unutilised GPU capacity into decentralised marketplaces</li>
+                            </ul>
+                            <div class="mt-3 bg-gray-100 p-2 rounded">
+                                <p class="text-metallic font-semibold text-sm">Success Metrics: Infrastructure operational, IRAP process initiated, first revenue streams via PoCs</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-phase relative flex items-start">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-base metallic-accent">2</div>
+                        <div class="ml-5 premium-card p-5 flex-1">
+                            <h3 class="text-lg font-semibold mb-2 text-metallic">Phase 2: Foundations (9 months)</h3>
+                            <ul class="space-y-1 text-sm text-gunmetal">
+                                <li>• <strong>Establish megacluster</strong> - Additional GPU procurement and integration</li>
+                                <li>• <strong>Secure 7 x Agency Contracts</strong> - Government agency outreach and relationship building</li>
+                                <li>• <strong>Secure 12 x PoCs </strong> - Proof of concepts with target agencies</li>
+                                <li>• <strong>Sell compute into AI marketplaces</strong> - Immediate revenue generation</li>
+                                <li>• Complete IRAP accreditation process for PROTECTED clearance</li>
+                            </ul>
+                            <div class="mt-3 bg-gray-100 p-2 rounded">
+                                <p class="text-metallic font-semibold text-sm">Success Metrics: Government contracts secured, PROTECTED clearance achieved</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-phase relative flex items-start">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-base metallic-accent">3</div>
+                        <div class="ml-5 premium-card p-5 flex-1">
+                            <h3 class="text-lg font-semibold mb-2 text-metallic">Phase 3: Scale</h3>
+                            <ul class="space-y-1 text-sm text-gunmetal">
+                                <li>• Secure $20m funding (equity and debt) to scale infrastructure and operations</li> 
+                                <li>• <strong>Secure defense contract</strong> - Department of Defence partnership</li>
+                                <li>• <strong>Secure research contract</strong> - CSIRO and university partnerships</li>
+                                <li>• Pursue Secret clearance level capabilities</li>
+                            </ul>
+                            <div class="mt-3 bg-gray-100 p-2 rounded">
+                                <p class="text-metallic font-semibold text-sm">Success Metrics: $20m capital secured, Defense & research partnerships, SECRET clearance pathway</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seed Funding Requirements -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-dollar-sign mr-3" style="color: var(--success-green);"></i>Pilot Funding Requirements
+            </h2>
+
+            <div class="premium-card bg-success p-5 mb-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-3" style="color: var(--success-green);">Funding Overview</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-2 bg-white rounded-lg">
+                                <span class="font-semibold text-metallic text-sm">Funding Target:</span>
+                                <span class="font-semibold text-metallic text-sm">$2.0M</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-white rounded-lg">
+                                <span class="font-semibold text-metallic text-sm">Structure:</span>
+                                <span class="font-semibold text-metallic text-sm">SAFE</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-white rounded-lg">
+                                <span class="font-semibold text-metallic text-sm">Valuation Cap:</span>
+                                <span class="font-semibold text-metallic text-sm">$10M</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-white rounded-lg">
+                                <span class="font-semibold text-metallic text-sm">Discount:</span>
+                                <span class="font-semibold text-metallic text-sm">20%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-3 text-gunmetal">Fund Allocation</h3>
+                        <div class="chart-container">
+                            <canvas id="fundAllocationChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!--Hardware & Infrastructure-->
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-3 text-rose-gold">Hardware & Infrastructure</h4>
+                    <div class="text-center">
+                        
+                    </div>
+                    <ul class="space-y-1 text-sm text-gray-200 mt-3">
+                        <li>• GPU Servers (32 NVIDIA RTX 6000)</li>
+                        <li>• Enterprise networking & storage</li>
+                        <li>• Security & compliance hardware</li>
+                        <li>• Data center infrastructure</li>
+                    </ul>
+                </div>
+
+                <!--Operations-->
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-3 text-rose-gold">Operations</h4>
+                    <div class="text-center">
+                        
+                    </div>
+                    <ul class="space-y-1 text-sm text-gray-200 mt-3">
+                        <li>• Core technical team (CTO, developers)</li>
+                        <li>• Sales & business development</li>
+                        <li>• Data center operations</li>
+                        <li>• Marketing & events</li>
+                    </ul>
+                </div>
+
+                <!--Other-->
+                <div class="premium-card metallic-accent p-5" style="border-left: 4px solid var(--rose-gold);">
+                    <h4 class="text-base font-semibold mb-3 text-rose-gold">Licenses + Other</h4>
+                    <div class="text-center">
+                        
+                    </div>
+                    <ul class="space-y-1 text-sm text-gray-200 mt-3">
+                        <li>• IRAP certification</li>
+                        <li>• Government security clearances</li>
+                        <li>• Compliance & audit requirements</li>
+                        <li>• Legal & regulatory setup</li>
+                        <li>• Contingency</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW Founder Section -->
+        <section>
+            <h2 class="text-3xl font-bold section-header flex items-center">
+                <i class="fas fa-user mr-3 icon-metallic"></i>Founder
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="md:col-span-1">
+                    <div class="text-center">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/f6a441bba7fae9907a2d982473359d91" alt="Krisstofer Sheather" class="mx-auto rounded-lg shadow-lg" style="max-width: 250px; width: 100%;">
+                    </div>
+                    <!--Founder-->
+                    <h3 class="text-xl font-semibold text-center text-metallic mt-4">Kristoffer Sheather</h3>
+                </div>
+
+                <div class="md:col-span-2">
+                    <div class="premium-card p-5">
+                        <p class="text-base text-gunmetal leading-relaxed">
+                            Kris' extensive experience building data centres and servicing government agencies positions him to succeed in this first-to-market endeavour. As one of the first providers of cloud-as-a-service to government agencies (2010), CloudCentral serviced >200 customers before being acquired in 2017. Kris also built a global GPU mining operation for Ethereum, with >2,500 GPUs distributed globally across data centres in the USA, Canada and Iceland. This rare blend of large-scale GPU network expertise and proven government service delivery equips Ethereal AI to capture significant market share in the nascent secure, sovereign AI market.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section class="metallic-accent">
+            <h2 class="text-3xl font-bold mb-5 flex items-center text-white">
+                <i class="fas fa-flag mr-3"></i>The Strategic Imperative
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-red-900 bg-opacity-50 p-5 rounded-lg">
+                    <h3 class="text-lg font-semibold mb-3" style="color: var(--problem-red);">
+                        <i class="fas fa-times-circle mr-2"></i>Cost of Inaction
+                    </h3>
+                    <ul class="space-y-1 text-sm text-gray-200">
+                        <li>• Permanent technological dependence on foreign infrastructure</li>
+                        <li>• Government agencies forced to compromise data sovereignty</li>
+                        <li>• Strategic vulnerability during geopolitical tensions</li>
+                        <li>• Loss of $2.8B government market to offshore providers</li>
+                        <li>• Continued export of Australian AI talent and capability</li>
+                    </ul>
+                </div>
+
+                <div class="bg-green-900 bg-opacity-50 p-5 rounded-lg">
+                    <h3 class="text-lg font-semibold mb-3" style="color: var(--success-green);">
+                        <i class="fas fa-check-circle mr-2"></i>First-Mover Advantage
+                    </h3>
+                    <ul class="space-y-1 text-sm text-gray-200">
+                        <li>• Capture 100% of sovereign AI cloud market</li>
+                        <li>• Build insurmountable regulatory moats via clearances</li>
+                        <li>• Establish long-term government partnerships</li>
+                        <li>• Conservative 46% funding buffer provides flexibility</li>
+                        <li>• Proven revenue model with immediate marketplace access</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-6 text-center bg-white bg-opacity-10 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-3 text-white">Australia's AI Independence Moment</h3>
+                <p class="text-base mb-5 text-gray-200">The sovereign AI megacluster represents Australia's declaration of technological independence. With $10M seed funding, we can build the foundation for national AI sovereignty while capturing a $2.8B government market with zero competition.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-5">
+                    <div class="p-3 rounded-lg rose-gold-accent">
+                        <p class="text-2xl font-bold">$10M</p>
+                        <p class="text-sm">Seed Investment</p>
+                    </div>
+                    <div class="p-3 rounded-lg rose-gold-accent">
+                        <p class="text-2xl font-bold">12 Months</p>
+                        <p class="text-sm">To Market Leadership</p>
+                    </div>
+                    <div class="p-3 rounded-lg rose-gold-accent">
+                        <p class="text-2xl font-bold">$52B</p>
+                        <p class="text-sm">Addressable Market</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="p-5 bg-gray-100 text-gray-600 text-sm">
+            <p class="text-center mb-2">
+                <strong>Investment Opportunity:</strong> This document presents a seed funding opportunity for Australia's first sovereign AI megacluster targeting government and enterprise markets.
+            </p>
+            <p class="text-center">
+                <strong>Sources:</strong> Australian Government Budget 2024-25, AGSVA security classifications, CoreWeave investor reports, industry analysis from IMARC and Statista. Financial projections based on detailed CAPEX/OPEX analysis and conservative market assumptions.
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Market Growth Chart
+        const ctx1 = document.getElementById('marketGrowthChart').getContext('2d');
+        new Chart(ctx1, {
+            type: 'line',
+            data: {
+                labels: ['2024', '2025', '2026', '2027', '2028', '2029', '2030', '2031', '2032', '2033', '2034'],
+                datasets: [{
+                    label: 'Australian AI Market (AUD Billions)',
+                    data: [9.41, 11.0, 12.8, 15.0, 17.5, 20.4, 23.8, 27.7, 32.3, 37.7, 43.71],
+                    borderColor: '#1C2526',
+                    backgroundColor: 'rgba(28, 37, 38, 0.1)',
+                    tension: 0.3,
+                    fill: true,
+                    pointBackgroundColor: '#E8B4A0',
+                    pointBorderColor: '#1C2526',
+                    pointBorderWidth: 2,
+                    pointRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: 'Market Size (AUD Billions)',
+                            color: '#2C3E40'
+                        },
+                        ticks: { color: '#2C3E40' }
+                    },
+                    x: {
+                        ticks: { color: '#2C3E40' }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        labels: { color: '#1C2526' }
+                    }
+                }
+            }
+        });
+
+        // Fund Allocation Chart
+        const ctx3 = document.getElementById('fundAllocationChart').getContext('2d');
+        new Chart(ctx3, {
+            type: 'pie',
+            data: {
+                labels: ['Hardware', 'Operations', 'Licenses', 'Other'],
+                datasets: [{
+                    data: [1000000, 400000, 400000, 200000],
+                    backgroundColor: [
+                        '#1C2526',
+                        '#E8B4A0',
+                        '#10B981',
+                        '#2C3E40'
+                    ],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#1C2526' }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Fund Allocation ($2.0M Total)',
+                        color: '#1C2526'
+                    }
+                }
+            }
+        });
+
+        // Revenue Projection Chart
+        const ctx4 = document.getElementById('revenueProjectionChart').getContext('2d');
+        new Chart(ctx4, {
+            type: 'line',
+            data: {
+                labels: ['Year 1', 'Year 2', 'Year 3', 'Year 4', 'Year 5', 'Year 6', 'Year 7', 'Year 8', 'Year 9', 'Year 10'],
+                datasets: [{
+                    label: 'Marketplace Revenue',
+                    data: [1.327104, 8.671795, 6.535728, 3.751508, 1.007101, 0, 0, 0, 0, 0],
+                    borderColor: '#10B981',
+                    backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                    tension: 0.3,
+                    pointBackgroundColor: '#10B981',
+                    pointBorderColor: '#ffffff',
+                    pointBorderWidth: 2,
+                    pointRadius: 4
+                }, {
+                    label: 'Agency Revenue',
+                    data: [2.341824, 7.57632, 15.132885, 24.641082, 33.711692, 37.591321, 38.471104, 39.372882, 40.297204, 41.244634],
+                    borderColor: '#1C2526',
+                    backgroundColor: 'rgba(28, 37, 38, 0.1)',
+                    tension: 0.3,
+                    pointBackgroundColor: '#E8B4A0',
+                    pointBorderColor: '#1C2526',
+                    pointBorderWidth: 2,
+                    pointRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: 'Annual Revenue ($M)',
+                            color: '#2C3E40'
+                        },
+                        ticks: { color: '#2C3E40' }
+                    },
+                    x: {
+                        ticks: { color: '#2C3E40' }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        labels: { color: '#1C2526' }
+                    }
+                }
+            }
+        });
+
+        // Cost Structure Chart
+        const ctx5 = document.getElementById('costStructureChart').getContext('2d');
+        new Chart(ctx5, {
+            type: 'bar',
+            data: {
+                labels: ['Personnel', 'Infrastructure', 'Operations', 'Compliance'],
+                datasets: [{
+                    label: 'Monthly Costs ($K)',
+                    data: [155, 30, 50, 50],
+                    backgroundColor: [
+                        '#1C2526',
+                        '#E8B4A0',
+                        '#2C3E40',
+                        '#10B981'
+                    ],
+                    borderWidth: 1,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: 'Monthly Cost ($K)',
+                            color: '#2C3E40'
+                        },
+                        ticks: { color: '#2C3E40' }
+                    },
+                    x: {
+                        ticks: { color: '#2C3E40' }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        labels: { color: '#1C2526' }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
